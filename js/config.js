@@ -8,7 +8,7 @@ const API_CONFIG = {
   // Base URL for the backend API
   BASE_URL: window.location.hostname === 'localhost' 
     ? 'http://localhost:3000'  // Development
-    : 'https://your-backend-api.onrender.com',  // Production - Replace with your Render URL
+    : 'https://api-20mk.onrender.com/',  // Production - Replace with your Render URL
   
   // API Endpoints
   ENDPOINTS: {
@@ -42,15 +42,15 @@ const LANGUAGE_CONFIG = {
 // Site Configuration
 const SITE_CONFIG = {
   NAME: 'كسرة - Kasrah',
-  DESCRIPTION: 'موقع رياضي متعدد اللغات',
+  DESCRIPTION: 'كسرة – موقع رياضي يغطي اخبار في الدوري السعودي، الانتقالات ، متابعة مباريات',
   VERSION: '1.0.0',
   
   // Social Media Links
   SOCIAL: {
-    FACEBOOK: 'https://facebook.com/kasrah',
-    TWITTER: 'https://twitter.com/kasrah',
-    INSTAGRAM: 'https://instagram.com/kasrah',
-    YOUTUBE: 'https://youtube.com/kasrah'
+    FACEBOOK: 'https://facebook.com/kasrah_news',
+    TWITTER: 'https://twitter.com/kasrah_news',
+    INSTAGRAM: 'https://instagram.com/kasrah_news',
+    YOUTUBE: 'https://youtube.com/kasrah_news'
   },
   
   // Contact Information
