@@ -1,0 +1,22 @@
+{
+  "name": "kasrah-frontend",
+  "version": "1.0.0",
+  "description": "Kasrah Sports Website Frontend",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server . -p 3000 -a 0.0.0.0",
+    "dev": "http-server . -p 3000 -a localhost",
+    "build": "echo 'Static site - no build step required'",
+    "deploy": "echo 'Deploying to Replit...'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  },
+  "keywords": ["sports", "website", "frontend", "arabic", "english"],
+  "author": "Kasrah Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

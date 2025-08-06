@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كسرة - Kasrah | موقع رياضي متعدد اللغات</title>
+    <meta name="description" content="موقع كسرة الرياضي - أحدث الأخبار والتحليلات الرياضية باللغتين العربية والإنجليزية">
+    <meta name="keywords" content="رياضة, كرة القدم, أخبار رياضية, تحليلات, كسرة">
+    <meta name="author" content="Kasrah Team">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kasrah.com/">
+    <meta property="og:title" content="كسرة - Kasrah | موقع رياضي متعدد اللغات">
+    <meta property="og:description" content="موقع كسرة الرياضي - أحدث الأخبار والتحليلات الرياضية">
+    <meta property="og:image" content="https://kasrah.com/assets/og-image.jpg">
+    <meta property="og:locale" content="ar_SA">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://kasrah.com/">
+    <meta property="twitter:title" content="كسرة - Kasrah | موقع رياضي متعدد اللغات">
+    <meta property="twitter:description" content="موقع كسرة الرياضي - أحدث الأخبار والتحليلات الرياضية">
+    <meta property="twitter:image" content="https://kasrah.com/assets/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/language-support.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-content">
+                    <!-- Logo -->
+                    <div class="navbar-brand">
+                        <a href="/" class="brand-link">
+                            <img src="assets/logo.png" alt="Kasrah Logo" class="logo" onerror="this.style.display='none'">
+                            <span class="brand-text">كسرة - Kasrah</span>
+                        </a>
+                    </div>
+
+                    <!-- Navigation Links -->
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a href="/" class="nav-link active" data-text="home">الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/articles" class="nav-link" data-text="articles">المقالات</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/pages/competitions" class="nav-link" data-text="competitions">المسابقات</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/pages/about" class="nav-link" data-text="about">حول الموقع</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/pages/contact" class="nav-link" data-text="contact">اتصل بنا</a>
+                        </li>
+                    </ul>
+
+                    <!-- Language Switcher -->
+                    <div class="language-switcher">
+                        <button class="language-btn active" data-language="ar" title="العربية">
+                            عربي
+                        </button>
+                        <button class="language-btn" data-language="en" title="English">
+                            EN
+                        </button>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" aria-label="قائمة">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-text="hero-title">
+                        أحدث الأخبار الرياضية
+                    </h1>
+                    <p class="hero-description" data-text="hero-description">
+                        تابع معنا آخر الأخبار والتحليلات الرياضية من جميع أنحاء العالم
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#articles" class="btn btn-primary" data-text="explore-articles">
+                            استكشف المقالات
+                        </a>
+                        <a href="/pages/about" class="btn btn-outline" data-text="learn-more">
+                            اعرف المزيد
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Articles Section -->
+        <section id="articles" class="articles-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-text="latest-articles">آخر المقالات</h2>
+                    <p class="section-description" data-text="articles-description">
+                        تابع أحدث التطورات في عالم الرياضة
+                    </p>
+                </div>
+
+                <!-- Loading State -->
+                <div id="articles-loading" class="loading">
+                    <span data-text="loading">جاري التحميل...</span>
+                </div>
+
+                <!-- Articles Grid -->
+                <div id="articles-grid" class="articles-grid" style="display: none;">
+                    <!-- Articles will be loaded here dynamically -->
+                </div>
+
+                <!-- Load More Button -->
+                <div class="load-more-container">
+                    <button id="load-more-btn" class="btn btn-outline" data-text="load-more" style="display: none;">
+                        تحميل المزيد
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-text="categories">التصنيفات</h2>
+                </div>
+                <div class="categories-grid">
+                    <a href="/category/football" class="category-card">
+                        <div class="category-icon">⚽</div>
+                        <h3 data-text="football">كرة القدم</h3>
+                    </a>
+                    <a href="/category/basketball" class="category-card">
+                        <div class="category-icon">🏀</div>
+                        <h3 data-text="basketball">كرة السلة</h3>
+                    </a>
+                    <a href="/category/tennis" class="category-card">
+                        <div class="category-icon">🎾</div>
+                        <h3 data-text="tennis">التنس</h3>
+                    </a>
+                    <a href="/category/olympics" class="category-card">
+                        <div class="category-icon">🏅</div>
+                        <h3 data-text="olympics">الأولمبياد</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">كسرة - Kasrah</h3>
+                    <p class="footer-description" data-text="footer-description">
+                        موقع رياضي متعدد اللغات يقدم أحدث الأخبار والتحليلات الرياضية
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle" data-text="quick-links">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="/" data-text="home">الرئيسية</a></li>
+                        <li><a href="/articles" data-text="articles">المقالات</a></li>
+                        <li><a href="/pages/about" data-text="about">حول الموقع</a></li>
+                        <li><a href="/pages/contact" data-text="contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-subtitle" data-text="social-media">وسائل التواصل</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 <span data-text="footer-copyright">كسرة - جميع الحقوق محفوظة</span></p>
+                <p class="powered-by">Powered by Kasrah Team 🏆</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/language-switcher.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/articles.js"></script>
+</body>
+</html>

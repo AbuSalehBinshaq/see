@@ -1,0 +1,395 @@
+/**
+ * Language Support CSS - دعم اللغات
+ * يدعم الاتجاهات المختلفة للعربية والإنجليزية
+ */
+
+/* إعدادات عامة للغة العربية */
+[lang="ar"], [dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* إعدادات عامة للغة الإنجليزية */
+[lang="en"], [dir="ltr"] {
+  direction: ltr;
+  text-align: left;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* مبدل اللغة */
+.language-switcher {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.language-btn {
+  padding: 8px 16px;
+  border: 2px solid #1e3a8a;
+  background: transparent;
+  color: #1e3a8a;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.language-btn:hover {
+  background: #1e3a8a;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.language-btn.active {
+  background: #1e3a8a;
+  color: white;
+  box-shadow: 0 4px 8px rgba(30, 58, 138, 0.3);
+}
+
+/* قائمة منسدلة للغة */
+.language-select {
+  padding: 8px 12px;
+  border: 2px solid #1e3a8a;
+  border-radius: 6px;
+  background: white;
+  color: #1e3a8a;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+}
+
+.language-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* تنسيق النصوص حسب اللغة */
+[data-text] {
+  transition: all 0.3s ease;
+}
+
+/* تنسيق التواريخ */
+.date-format {
+  font-style: italic;
+  color: #6b7280;
+}
+
+/* تنسيق الأرقام */
+[lang="ar"] .number {
+  font-family: 'Arial', sans-serif;
+}
+
+[lang="en"] .number {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* تنسيق القوائم */
+[lang="ar"] ul, [lang="ar"] ol {
+  padding-right: 20px;
+  padding-left: 0;
+}
+
+[lang="en"] ul, [lang="en"] ol {
+  padding-left: 20px;
+  padding-right: 0;
+}
+
+/* تنسيق الجداول */
+[lang="ar"] table th,
+[lang="ar"] table td {
+  text-align: right;
+}
+
+[lang="en"] table th,
+[lang="en"] table td {
+  text-align: left;
+}
+
+/* تنسيق النماذج */
+[lang="ar"] .form-group {
+  text-align: right;
+}
+
+[lang="en"] .form-group {
+  text-align: left;
+}
+
+/* تنسيق الأزرار */
+[lang="ar"] .btn {
+  margin-left: 10px;
+  margin-right: 0;
+}
+
+[lang="en"] .btn {
+  margin-right: 10px;
+  margin-left: 0;
+}
+
+/* تنسيق التنبيهات */
+.alert {
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin: 10px 0;
+  border: 1px solid transparent;
+}
+
+[lang="ar"] .alert {
+  text-align: right;
+}
+
+[lang="en"] .alert {
+  text-align: left;
+}
+
+.alert-success {
+  background-color: #d1fae5;
+  border-color: #10b981;
+  color: #065f46;
+}
+
+.alert-error {
+  background-color: #fee2e2;
+  border-color: #ef4444;
+  color: #991b1b;
+}
+
+.alert-warning {
+  background-color: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.alert-info {
+  background-color: #dbeafe;
+  border-color: #3b82f6;
+  color: #1e40af;
+}
+
+/* تنسيق البطاقات */
+.article-card {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.article-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+[lang="ar"] .article-card {
+  text-align: right;
+}
+
+[lang="en"] .article-card {
+  text-align: left;
+}
+
+/* تنسيق الصور */
+.article-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* تنسيق المحتوى */
+.article-content {
+  padding: 16px;
+}
+
+.article-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.article-description {
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.article-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+/* تنسيق التنقل */
+.navbar {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  padding: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-nav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+.navbar-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav a:hover {
+  color: #dbeafe;
+}
+
+/* تنسيق التذييل */
+.footer {
+  background: #1f2937;
+  color: white;
+  padding: 2rem 0;
+  margin-top: 3rem;
+}
+
+[lang="ar"] .footer {
+  text-align: right;
+}
+
+[lang="en"] .footer {
+  text-align: left;
+}
+
+/* تنسيق الشعارات */
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.badge-primary {
+  background: #1e3a8a;
+  color: white;
+}
+
+.badge-secondary {
+  background: #6b7280;
+  color: white;
+}
+
+.badge-success {
+  background: #10b981;
+  color: white;
+}
+
+/* تنسيق الأيقونات */
+.icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+}
+
+[lang="ar"] .icon {
+  margin-left: 4px;
+  margin-right: 0;
+}
+
+[lang="en"] .icon {
+  margin-right: 4px;
+  margin-left: 0;
+}
+
+/* تنسيق الشريط الجانبي */
+.sidebar {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+[lang="ar"] .sidebar {
+  border-right: 3px solid #1e3a8a;
+  border-left: none;
+}
+
+[lang="en"] .sidebar {
+  border-left: 3px solid #1e3a8a;
+  border-right: none;
+}
+
+/* تنسيق التحميل */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+.loading::after {
+  content: '';
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e5e7eb;
+  border-top: 2px solid #1e3a8a;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-left: 8px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* تنسيق الاستجابة */
+@media (max-width: 768px) {
+  .language-switcher {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .navbar-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .article-meta {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+  
+  [lang="ar"] .article-meta {
+    align-items: flex-end;
+  }
+}
+
+/* تنسيق الطباعة */
+@media print {
+  .language-switcher,
+  .navbar,
+  .footer {
+    display: none;
+  }
+  
+  .article-card {
+    break-inside: avoid;
+    margin-bottom: 20px;
+  }
+} 
